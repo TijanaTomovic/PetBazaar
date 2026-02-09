@@ -1,0 +1,24 @@
+# Node modules
+/node_modules/
+/frontend/node_modules/
+
+# Env fajlovi (tajne)
+.env
+
+#production
+/frontend/build
+
+
+# OS fajlovi
+/backend/config/config.env
+/frontend/.env.local
+/frontend/.env.develpoment.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+

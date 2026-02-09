@@ -1,0 +1,356 @@
+[
+    {
+       "name" :  "Bengalska mačka", 
+       "price" : "40000",
+       "description" : "Bengalska mačka je velika, uglađena i veoma mišićava mačka sa gustim repom koji nosi nisko. Divlji izgled bengalske mačke pojačan je njenim prepoznatljivim gustim i raskošnim pegavim ili mermernim krznom. Njena široka glava ima male uši i izražene jastučiće za brkove a oči su u crnom obrubu i u obliku badema. Rep je gust i sužava se do crnog vrha. Ne postoji nijedna druga rasa mačaka koja ima efekat zlatne ili biserne prašine (sjaj), koji se može primetiti na nekim bengalskim mačkama a može biti vrlo zahtevna zbog visokog nivoa aktivnosti.",
+       "ratings" : 4.5,
+       "images" : 
+        [{
+          "public_id": "products/macka1",
+          "url": "/product/images/macka1.jpg"
+         }],
+        "category" : "Mačke",
+        "seller" : "Tijana Tomovic",
+        "stock" : 50, 
+        "numOfReviews" : 32, 
+        "reviews" : []
+
+        
+      
+    }, 
+    {
+        "name" :  "Birmanska mačka", 
+       "price" : "70000 ",
+       "description" : "Birmanska mačka je poluduge dlake, tamnije boje do vrhova lica, nogu, ušiju i repa i blede boje tela. Ona je velika mačka punog tela i kratkih nogu. Birmanska mačka ima plave oči i čisto bele šape. Prednje rukavice pokrivaju samo šape, ali zadnje čarapice su duže. Glava je široka i zaobljena ušima srednje veličine. Birmanske mačke mogu biti različitih boja.",
+       "ratings" : 1.65,
+       "images" : 
+        [{
+          "public_id": "products/macka2",
+          "url": "/product/images/macka2.jpg"
+         }],
+        "category" : "Mačke",
+        "seller" : "Tijana Tomovic",
+        "stock" : 0, 
+        "numOfReviews" : 2, 
+        "reviews" : []
+
+    },
+    {
+        "name" :  "Bigl", 
+       "price" : "20000",
+       "description" : "Ovi čvrsti i smeli mali psi imaju ljubazne izraze lica, kompaktni su i sportske građe. Imaju kratke dlake koje su guste i otporne na vremenske prilike i ima ih u nizu boja i šara (pogledajte standard rase za detalje). Njihova visina je 33–40 cm, a težina je oko 10–11 kg.",
+       "ratings" : 3.8,
+       "images" : 
+        [{
+          "public_id": "products/pas1",
+          "url": "/product/images/pas1.jpg"
+         }],
+        "category" : "Psi",
+        "seller" : "Tijana Tomovic",
+        "stock" : 10, 
+        "numOfReviews" : 50, 
+        "reviews" : []
+
+    },
+    {
+        "name" :  "Komondor", 
+       "price" : "45000",
+       "description" : "Veliki, snažni komondor ima izuzetno prepoznatljivo belo krzno na kome se gornji sloj i poddlaka međusobno prepliću u dugačke rese nalik filcu. Odrasli psi prosečno imaju visinu 80 cm i težinu od 50–61 kg, a odrasle ženke u proseku od 70 cm i 36–50 kg.",
+       "ratings" : 2.8,
+       "images" : 
+        [{
+          "public_id": "products/pas2",
+          "url": "/product/images/pas2.jpg"
+         }],
+        "category" : "Psi",
+        "seller" : "Tijana Tomovic",
+        "stock" : 3, 
+        "numOfReviews" : 20, 
+        "reviews" : []
+
+    }, 
+    {
+        "name" :  "Hovavart", 
+       "price" : "32000",
+       "description" : "Veliki, moćni pas sa srednje dugačkom / dugačkom dlakom, hovavart je malo duži nego što je visok. Mužjaci su primetno muževni, a ženke ženstvene. Odrasli mužjaci imaju 63–70 cm i teže 30–40 kg, a ženke su visoke 58–65 cm i teške 25–35 kg. Krzno je otporno na vremenske prilike i ima ga u crnoj, žutoj ili crno-zlatnoj boji.",
+       "ratings" : 4.9,
+       "images" : 
+        [{
+          "public_id": "products/pas3",
+          "url": "/product/images/pas3.jpg"
+         }],
+        "category" : "Psi",
+        "seller" : "Tijana Tomovic",
+        "stock" : 40, 
+        "numOfReviews" : 67, 
+        "reviews" : []
+    },
+    {
+        "name" :  "Zečevi", 
+       "price" : "1000",
+       "description" : "Zečevi postaju sve popularniji kućni ljubimci. Međutim, mnogi ljudi usvajaju zečeve kao kućne ljubimce, a da prethodno nisu istražili kako da se brinu o njima, i zbog toga na kraju imaju razne probleme koji su se mogli sprečiti. ",
+       "ratings" : 1.9,
+       "images" : 
+        [{
+          "public_id": "products/zec1",
+          "url": "/product/images/zec1.jpg"
+         }],
+        "category" : "Glodari",
+        "seller" : "Tijana Tomovic",
+        "stock" : 10, 
+        "numOfReviews" : 17, 
+        "reviews" : []
+
+    },
+    {
+        "name" :  "Kanarinci", 
+       "price" : "500",
+       "description" : "Kanarinci uživaju u interakciji i stimulaciji. Pravite im raznovrsne igračke i obezbedite im dovoljno vremena izvan kaveza ili volijere kako biste im omogućili let i vežbu. ",
+       "ratings" : 4.0,
+       "images" : 
+        [{
+          "public_id": "products/ptica1",
+          "url": "/product/images/ptica1.jpg"
+         }],
+        "category" : "Ptice",
+        "seller" : "Tijana Tomovic",
+        "stock" : 80, 
+        "numOfReviews" : 57, 
+        "reviews" : []
+
+    }, 
+    {
+        "name" :  "Papagaj", 
+        "price" : "2500",
+        "description" : "Među najpopularnije vrste papagaja za držanje u kućnim uslovima, svakako spadaju tigrice, nimfe, pevajući papagaji i kozice. Iz porodice Agapornisa, tu su rozenkolisi, fišeri i personata. Nimfe su slične veličine kao kozice i pevajući papagaj, i spadaju u srednje velike papagaje. Tigrice, fišeri, perosonate i rozenkolisi su mali papagaji. ",
+        "ratings" : 4.0,
+        "images" : 
+         [{
+           "public_id": "products/ptica2",
+           "url": "/product/images/ptica2.jpg"
+          }],
+         "category" : "Ptice",
+         "seller" : "Tijana Tomovic",
+         "stock" : 30, 
+         "numOfReviews" : 8, 
+         "reviews" : []
+    }, 
+    {
+        "name" :  "Akvarijum", 
+        "price" : "10500",
+        "description" : "Dennerle Nano Cube white glass napravljena od visoko providnog stakla stvara kristalno jasan pogled na prekrasan pejzaž.  Nano cube ne ostavlja mesta za neispunjene želje. Svaki enterijer od dnevne sobe do kancelarije može se nadograditi sa Dennerle Nano Cube. ",
+        "ratings" : 4.0,
+        "images" : 
+         [{
+           "public_id": "products/akvarijum1",
+           "url": "/product/images/akvarijum1.jpg"
+          }],
+         "category" : "Akvaristika",
+         
+        "seller" : "Tijana Tomovic",
+         "stock" : 5, 
+         "numOfReviews" : 70, 
+         "reviews" : []
+
+    }, 
+    {
+        "name" :  "Ribice", 
+        "price" : "500",
+        "description" : "Zlatne ribe su u akvaristici popularne kao početničke ribe. Za njih se vežu jedne od najvećih zabluda kada su u pitanju kućni ljubimci, te zbog toga i pate. Najčešće se drže u staklenim ili plastičnim kuglama. ",
+        "ratings" : 3.0,
+        "images" : 
+         [{
+           "public_id": "products/ribice1",
+           "url": "/product/images/ribice1.jpg"
+          }],
+         "category" : "Akvaristika",
+         "seller" : "Tijana Tomovic",
+         "stock" : 90, 
+         "numOfReviews" : 55, 
+         "reviews" : []
+    }, 
+    {
+        "name" :  "Terarijum", 
+        "price" : "78000",
+        "description" : "Terarijumi sa veoma slični akvarijumima, uz dve bitne razlike: zidovi terarijuma su tanji, što omogućava precizniju kontrolu temperature i terarijum sadrži rupice za vazduh, koje moraju biti dovoljno male da reptil, posebno zmija, ne pobegne kroz njih. Reptilima su potrebni što veći terarijumi, iako deluje kao da se ne kreću mnogo. Jedan terarijum kapaciteta 80l dovoljan je za dve kornjače do 10cm dužine, dok su gušterima i zmijama potrebni veći. ",
+        "ratings" : 5.0,
+        "images" : 
+         [{
+           "public_id": "products/terarijum1",
+           "url": "/product/images/terarijum1.jpg"
+          }],
+         "category" : "Teraristika",
+         
+         "seller" : "Tijana Tomovic",
+         "stock" : 0, 
+         "numOfReviews" : 5, 
+         "reviews" : []
+
+    },
+    {
+      "name" :  "Odeća za pse", 
+      "price" : "1500",
+      "description" : "Džemperi za pse.",
+      "ratings" : 5.0,
+      "images" : 
+       [{
+         "public_id": "products/dzemper",
+         "url": "/product/images/dzemper.jpg"
+        }],
+       "category" : "Psi",
+       
+       "seller" : "Tijana Tomovic",
+       "stock" : 5, 
+       "numOfReviews" : 5, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Povodac za pse", 
+      "price" : "2500",
+      "description" : "U našoj ponudi su klasični povodnici, fiksne dužine, a imamo i regulacione povoce za pse kojima možemo modifikovati dužinu tokom šetnje u skladu sa potrebama.",
+      "ratings" : 5.0,
+      "images" : 
+       [{
+         "public_id": "products/povodac",
+         "url": "/product/images/povodac.jpg"
+        }],
+       "category" : "Psi",
+       
+       "seller" : "Tijana Tomovic",
+       "stock" : 45, 
+       "numOfReviews" : 10, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Hrana za mačke", 
+      "price" : "400",
+      "description" : "Znamo da je svaka mačka drugačija i zato smo kreirali asortiman hranljive hrane za mačke sa nečim za svaku mačku, bez obzira na njen uzrast ili zahteve.",
+      "ratings" : 4.0,
+      "images" : 
+       [{
+         "public_id": "products/hrana1",
+         "url": "/product/images/hrana1.jpg"
+        }],
+       "category" : "Mačke",
+      
+       "seller" : "Tijana Tomovic",
+       "stock" : 100, 
+       "numOfReviews" : 56, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Hrana za mačke", 
+      "price" : "550",
+      "description" : "Znamo da je svaka mačka drugačija i zato smo kreirali asortiman hranljive hrane za mačke sa nečim za svaku mačku, bez obzira na njen uzrast ili zahteve.",
+      "ratings" : 4.0,
+      "images" : 
+       [{
+         "public_id": "products/hrana2",
+         "url": "/product/images/hrana2.jpg"
+        }],
+       "category" : "Mačke",
+      
+       "seller" : "Tijana Tomovic",
+       "stock" : 100, 
+       "numOfReviews" : 16, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Hranilica", 
+      "price" : "2000",
+      "description" : "Hranilica za ptice unutrasnja sa kukama 7 x 4 x 8 cm · Hranilica za ptice Toledo 23 x 7 x 7.5 cm",
+      "ratings" : 4.0,
+      "images" : 
+       [{
+         "public_id": "products/hranilica",
+         "url": "/product/images/hranilica.jpg"
+        }],
+       "category" : "Teraristika",
+       
+       "seller" : "Tijana Tomovic",
+       "stock" : 10, 
+       "numOfReviews" : 16, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Oprema za akvarijume", 
+      "price" : "1600",
+      "description" : "Oprema za sve vrste akvarijuma.",
+      "ratings" : 5.0,
+      "images" : 
+       [{
+         "public_id": "products/opremaakv",
+         "url": "/product/images/opremaakv.jpg"
+        }],
+       "category" : "Akvaristika",
+      
+       "seller" : "Tijana Tomovic",
+       "stock" : 1, 
+       "numOfReviews" : 1, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Igračke za mačke", 
+      "price" : "370",
+      "description" : "Igračke za mačke.",
+      "ratings" : 4.7,
+      "images" : 
+       [{
+         "public_id": "products/opremamacke",
+         "url": "/product/images/opremamacke.jpg"
+        }],
+       "category" : "Mačke",
+       
+       "seller" : "Tijana Tomovic",
+       "stock" : 60, 
+       "numOfReviews" : 16, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Hranilica za pse", 
+      "price" : "2000",
+      "description" : "Hranilica za pse.",
+      "ratings" : 2.0,
+      "images" : 
+       [{
+         "public_id": "products/opremapsi",
+         "url": "/product/images/opremapsi.jpg"
+        }],
+       "category" : "Psi",
+   
+       
+       "seller" : "Tijana Tomovic",
+       "stock" : 45, 
+       "numOfReviews" : 56, 
+       "reviews" : []
+
+    },
+    {
+      "name" :  "Filter za akvarijume", 
+      "price" : "6000",
+      "description" : "Filter za akvarijume.",
+      "ratings" : 2.0,
+      "images" : 
+       [{
+         "public_id": "products/filter",
+         "url": "/product/images/filter.jpg"
+        }],
+       "category" : "Akvaristika",
+      
+       "seller" : "Tijana Tomovic",
+       "stock" : 65, 
+       "numOfReviews" : 6, 
+       "reviews" : []
+
+    }
+
+   
+
+]

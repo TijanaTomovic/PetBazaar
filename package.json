@@ -1,0 +1,33 @@
+{
+  "name": "projekat-fullstack",
+  "version": "1.0.0",
+  "description": "Fullstack projekat sa frontend i backend",
+  "main": "backend/server.js",
+  "engines": {
+    "node": "18.x",
+    "npm": "9.x"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "server": "node backend/server.js",
+    "client": "cd frontend && npm start",
+    "install-client": "cd frontend && npm install",
+    "build-client": "cd frontend && npm run build",
+    "heroku-postbuild": "npm run install-client && npm run build-client"
+  },
+  "author": "Tvoje Ime",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^7.8.9",
+    "nodemailer": "^8.0.1",
+    "stripe": "^20.3.1",
+    "validator": "^13.15.26",
+    "ws": "^8.19.0"
+  }
+}
